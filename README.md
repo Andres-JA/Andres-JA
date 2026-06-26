@@ -23,8 +23,8 @@
 
 ### 🛠️ Lenguajes y Herramientas
 
-<code><img height="20" src="https://img.icons8.com/nolan/96/azure-1.png"></code> Azure
-<code><img height="20" src="https://img.icons8.com/nolan/96/ms-sql-server.png"></code> SQLServer
+<code><img height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg"></code> Azure
+<code><img height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg"></code> SQLServer
 <code><img height="20" src="https://img.icons8.com/nolan/96/python.png"></code> Python
 <code><img height="20" src="https://img.icons8.com/nolan/96/linux.png"></code> Linux
 <code><img height="20" src="https://img.icons8.com/nolan/96/git.png"></code> Git
