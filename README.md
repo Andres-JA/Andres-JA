@@ -17,7 +17,7 @@
 - :credit_card: My nombre es **Jairo Angulo** 
 - :school: Actualmente soy estudiante de **Escuela Politécnica Nacional**
 - :books: Mi carrera es **Ingeniería en Ciencias de la Computación**
-- :sweat_smile:  Me interesa Redes y conectividad / Cloud Computing / Ciberseguridad
+- :fire:  Me interesa Redes y conectividad / Cloud Computing / Ciberseguridad
 
 ---
 
