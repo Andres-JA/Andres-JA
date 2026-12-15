@@ -1,33 +1,40 @@
-<h2 title="Hola"> Hola 👋, ¡Soy Jairo!</h2>
+# Jairo Angulo
 
-<a href="https://www.linkedin.com/in/jairo-angulo-5898233b5?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
-  <img align="left" alt="Jairo's LinkedIn" width="24px" src="https://img.icons8.com/nolan/96/linkedin.png" />
-</a>
-<a href="https://www.instagram.com/andres.jairoo?igsh=MTlvbjhmZmc3MW45bw==" target="_blank">
-  <img align="left" alt="Jairo's Instagram" width="24px" src="https://img.icons8.com/nolan/96/instagram-new.png" />
-</a>
+**Estudiante de Ingeniería en Ciencias de la Computación · Escuela Politécnica Nacional**
 
-<br />
-<br />
+Me enfoco en infraestructura cloud, redes y automatización. Mis proyectos documentan cómo despliego servicios, valido controles de acceso y automatizo tareas de operación.
 
-<img align="right" alt="GIF" src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="180" />
+[LinkedIn](https://www.linkedin.com/in/jairo-angulo-5898233b5/) · [Repositorios](https://github.com/Andres-JA?tab=repositories)
 
-### 👤 Sobre Mí
+## Proyectos destacados
 
-- :credit_card: My nombre es **Jairo Angulo** 
-- :school: Actualmente soy estudiante de **Escuela Politécnica Nacional**
-- :books: Mi carrera es **Ingeniería en Ciencias de la Computación**
-- :fire:  Me interesa Redes y conectividad / Cloud Computing / Ciberseguridad
-
----
-
-### 🛠️ Lenguajes y Herramientas
-
-<code><img height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg"></code> Azure
-<code><img height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg"></code> SQLServer
-<code><img height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"></code> Python
-<code><img height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg"></code> Linux
-<code><img height="20" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"></code> Git
-
----
-
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Andres-JA/azure-secure-infrastructure-lab"><img src="https://raw.githubusercontent.com/Andres-JA/azure-secure-infrastructure-lab/main/evidence/architecture/architecture-diagram.png" width="380" alt="Diagrama de Azure con subred web, subred privada y servicios de monitoreo"></a>
+      <h3><a href="https://github.com/Andres-JA/azure-secure-infrastructure-lab">Azure Secure Infrastructure Lab</a></h3>
+      <p>Desplegué un servicio web y una base de datos privada en Azure. Documenté el aislamiento entre subredes, el monitoreo y el control de costos, y definí la red en Bicep.</p>
+      <p><strong>Tecnologías</strong> · Azure, Bicep, Ubuntu, PostgreSQL</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Andres-JA/azure-devops-cicd-lab"><img src="https://raw.githubusercontent.com/Andres-JA/azure-devops-cicd-lab/main/screenshots/02-local-dashboard-docker.png" width="380" alt="Panel de CloudPulse con el estado y el historial de disponibilidad de una API"></a>
+      <h3><a href="https://github.com/Andres-JA/azure-devops-cicd-lab">CloudPulse · Azure DevOps Lab</a></h3>
+      <p>Construí un panel que registra la disponibilidad y el tiempo de respuesta de una API. El laboratorio incluye un flujo de CI/CD con GitHub Actions para probar y escanear imágenes y desplegar en Azure Container Apps.</p>
+      <p><strong>Tecnologías</strong> · Docker Compose, GitHub Actions, FastAPI, React</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Andres-JA/linux-server-administration-automation"><img src="https://raw.githubusercontent.com/Andres-JA/linux-server-administration-automation/main/screenshots/automation-06-backup-restore.png" width="380" alt="Terminal con la restauración de un respaldo y la verificación de integridad mediante SHA-256"></a>
+      <h3><a href="https://github.com/Andres-JA/linux-server-administration-automation">Linux Server Administration &amp; Automation</a></h3>
+      <p>Configuré el acceso SSH y los permisos de un servidor Ubuntu. Automaticé el monitoreo y los respaldos con Bash y systemd, y verifiqué una restauración con SHA-256.</p>
+      <p><strong>Tecnologías</strong> · Ubuntu Server, Bash, systemd, Nginx</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Andres-JA/BackEnd-SpringBoot"><img src="https://raw.githubusercontent.com/Andres-JA/BackEnd-SpringBoot/main/images/img3.jpeg" width="380" alt="Documentación interactiva de la API de comercio electrónico en Swagger UI"></a>
+      <h3><a href="https://github.com/Andres-JA/BackEnd-SpringBoot">API REST de comercio electrónico</a></h3>
+      <p>Implementé una API para gestionar usuarios, productos y recibos. El servidor calcula los importes y actualiza el inventario al registrar una compra.</p>
+      <p><strong>Tecnologías</strong> · Java, Spring Boot, PostgreSQL, Swagger UI</p>
+    </td>
+  </tr>
+</table>
