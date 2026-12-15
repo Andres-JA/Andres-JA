@@ -8,6 +8,13 @@ Me enfoco en infraestructura cloud, redes y automatización. Mis proyectos docum
 
 [LinkedIn](https://www.linkedin.com/in/jairo-angulo-5898233b5/) · [Repositorios](https://github.com/Andres-JA?tab=repositories)
 
+## Herramientas y tecnologías
+
+- **Cloud y DevOps** · Microsoft Azure, AWS, Docker, Docker Compose, GitHub Actions, Bicep y Git
+- **Linux y automatización** · Ubuntu Server, Bash, systemd, OpenSSH y Nginx
+- **Bases de datos** · PostgreSQL y Microsoft SQL Server
+- **Desarrollo** · Python, Java, TypeScript, FastAPI, Spring Boot y React
+
 ## Proyectos destacados
 
 <table>
