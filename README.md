@@ -1,5 +1,7 @@
 # Jairo Angulo
 
+<img align="right" src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="125" alt="Animación decorativa de programación" />
+
 **Estudiante de Ingeniería en Ciencias de la Computación · Escuela Politécnica Nacional**
 
 Me enfoco en infraestructura cloud, redes y automatización. Mis proyectos documentan cómo despliego servicios, valido controles de acceso y automatizo tareas de operación.
