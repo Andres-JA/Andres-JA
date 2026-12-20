@@ -34,7 +34,7 @@ Me enfoco en infraestructura cloud, redes y automatización. Mis proyectos docum
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Andres-JA/linux-server-administration-automation"><img src="https://raw.githubusercontent.com/Andres-JA/linux-server-administration-automation/main/screenshots/automation-06-backup-restore.png" width="380" alt="Terminal con la restauración de un respaldo y la verificación de integridad mediante SHA-256"></a>
+      <a href="https://github.com/Andres-JA/linux-server-administration-automation"><img src="assets/diagrama_arquitectura.png" width="380" alt="Diagrama de arquitectura del proyecto Linux Server Administration &amp; Automation"></a>
       <h3><a href="https://github.com/Andres-JA/linux-server-administration-automation">Linux Server Administration &amp; Automation</a></h3>
       <p>Configuré el acceso SSH y los permisos de un servidor Ubuntu. Automaticé el monitoreo y los respaldos con Bash y systemd, y verifiqué una restauración con SHA-256.</p>
       <p><strong>Tecnologías</strong> · Ubuntu Server, Bash, systemd, Nginx</p>
